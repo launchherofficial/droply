@@ -1,0 +1,11 @@
+grant usage on schema public to anon, authenticated;
+grant select on public.shops to anon;
+grant select on public.products to anon;
+grant select on public.drops to anon;
+grant select on public.pickup_slots to anon;
+grant insert on public.orders to anon;
+grant insert on public.order_items to anon;
+grant insert on public.order_item_box_selections to anon;
+grant insert on public.waitlist_entries to anon;
+grant insert on public.inquiries to anon;
+notify pgrst, 'reload schema';
